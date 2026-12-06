@@ -1,2 +1,2 @@
-# socialismeetbarbarie
-A personal theoretical journal
+# Socialisme Et Barbarie
+A personal socialist theoretical journal. 
