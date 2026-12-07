@@ -432,3 +432,16 @@ blockquote {
     padding-top: 24px;
   }
 }
+
+.site-title {
+  margin-bottom: 8px;
+}
+
+.site-subtitle {
+  margin: 0 0 24px;
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: normal;
+  letter-spacing: 2px;
+  text-align: center;
+}
